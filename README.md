@@ -1,18 +1,50 @@
-# GitHub Repository Bootstrap
+# JourneyEventMesh
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Versioned event and customer-journey SDK primitives for privacy-aware identity linking, session/funnel/lifecycle models, event-quality checks, replay, and attribution under consumer-defined permissions.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Product teams need consistent event and journey concepts across applications and services. Event envelopes, identity relationships, sessions, funnels, lifecycle stages, quality checks, replay, and attribution can otherwise be defined differently by each consumer, making analytics and cross-product interpretation difficult.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+JourneyEventMesh is an exploratory SDK capability concept for reusable, versioned event and journey primitives while leaving permissions, business-event definitions, and business outcomes under consumer ownership.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+## Capability areas to explore
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+- **Versioned event envelopes:** provide consistent event context and versioning concepts for consumer applications.
+- **Privacy-aware identity linking:** support identity relationships only within consumer-defined permissions and purposes.
+- **Session and journey models:** provide reusable session, funnel, and lifecycle concepts.
+- **Event-quality checks:** make malformed, incomplete, duplicate, stale, or inconsistent event data visible.
+- **Replay:** explore controlled replay of event data with explicit semantics and traceability.
+- **Attribution:** support consumer-defined attribution context without claiming universal business meaning.
+- **Consumer-owned permissions and outcomes:** let each consuming product define its permissions, business events, and business outcomes.
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+These are capability areas to validate, not claims that analytics accuracy, attribution accuracy, adoption, or business outcomes have been demonstrated.
+
+## Product boundaries still to validate
+
+JourneyEventMesh describes SDK primitives and versioned event/journey concepts. It is not a hosted customer-data platform, data warehouse, or complete analytics platform. Consumers own permissions, business-event definitions, and business outcomes.
+
+Identity linking and event processing must remain within consumer-defined permissions, lawful purposes, and privacy requirements. No identity relationship or attribution result should be treated as valid merely because an event can be technically joined.
+
+The canonical maintainer, actual consumers, stable versioned contract, supported runtimes, compatibility policy, and distribution details remain open for validation.
+
+## Product documentation
+
+- [Capability overview](docs/product/overview.md)
+- [Capability scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+- [Project positioning](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No supported language/runtime, schema/API contract, identity model, provider, architecture, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions and reusable baseline capabilities, not JourneyEventMesh product functionality.
 
 ## Why this exists
 
